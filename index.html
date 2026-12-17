@@ -22,10 +22,10 @@
 <input id="name" type="search" placeholder="Nombre del contacto" autocomplete="name">
 <p class="note" id="importInfo"></p>
 <div class="grid">
-<button id="importBtn">📥 Importar contactos</button>
+<label for="vcf" class="filebtn" id="importBtn">📥 Importar contactos</label>
 <button id="clearContacts" hidden>🗑️ Borrar importados</button>
 </div>
-<input id="vcf" type="file" accept=".vcf,text/vcard,text/x-vcard" hidden>
+<input id="vcf" class="visually-hidden" type="file">
 </section>
 
 <section id="results" class="card" hidden>

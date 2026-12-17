@@ -217,8 +217,6 @@ function updateImportInfo(){
   $("resultsTitle").textContent = hasImported() ? "Contactos" : "Contactos de prueba";
 }
 
-$("importBtn").addEventListener("click", () => $("vcf").click());
-
 $("vcf").addEventListener("change", async e => {
   const file = e.target.files[0];
   e.target.value = "";

@@ -21,3 +21,7 @@ button:active{transform:scale(.99)}
 .status{margin:14px 2px}
 @media(max-width:420px){main{padding:18px 12px}.grid{grid-template-columns:1fr}}
 textarea{resize:vertical}
+.filebtn{display:flex;align-items:center;justify-content:center;min-height:46px;margin:0;padding:10px 14px;border:1px solid #ccc;border-radius:12px;background:#fff;font-size:16px;font-weight:600;cursor:pointer;text-align:center}
+.filebtn:active{transform:scale(.99)}
+.visually-hidden{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden;clip:rect(0 0 0 0)}
+#vcf:focus-visible+*,.filebtn:focus-within{outline:2px solid #111}
