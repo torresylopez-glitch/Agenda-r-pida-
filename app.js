@@ -31,9 +31,18 @@ function renderResults(query){
     const row = document.createElement("div");
     row.className = "contact-row";
     const b = document.createElement("button");
+    b.className = "pick";
     b.textContent = `${c.name} · ${c.phone}`;
     b.addEventListener("click", () => selectContact(c));
-    row.appendChild(b);
+    const w = document.createElement("button");
+    w.className = "send";
+    w.textContent = "💬";
+    w.setAttribute("aria-label", "Enviar WhatsApp a " + c.name);
+    w.addEventListener("click", () => {
+      selectContact(c);
+      enviarWhatsApp(c);
+    });
+    row.append(b, w);
     list.appendChild(row);
   });
 }
@@ -68,9 +77,18 @@ $("call").addEventListener("click", () => {
   location.href = "tel:" + selected.phone;
 });
 
+// Abre WhatsApp con el contacto y, si hay, el mensaje escrito.
+function enviarWhatsApp(contacto){
+  const numero = "34" + contacto.phone.replace(/\D/g, "");
+  const mensaje = $("message").value.trim();
+  let url = "https://wa.me/" + numero;
+  if(mensaje) url += "?text=" + encodeURIComponent(mensaje);
+  location.href = url;
+}
+
 $("wa").addEventListener("click", () => {
   if(!selected){ status("Selecciona primero un contacto."); return; }
-  location.href = "https://wa.me/34" + selected.phone.replace(/\D/g, "");
+  enviarWhatsApp(selected);
 });
 
 function escapeICS(value){
