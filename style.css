@@ -6,7 +6,7 @@ header p{margin:5px 0 18px;color:#666}
 .card{background:#fff;border:1px solid #ddd;border-radius:18px;padding:16px;margin:12px 0}
 h2{font-size:18px;margin:0 0 12px}
 label{display:block;font-size:14px;font-weight:600;margin:12px 0 7px}
-input,select,textarea{width:100%;padding:13px;border:1px solid #ccc;border-radius:12px;background:#fff;font:inherit}
+input,select{width:100%;padding:13px;border:1px solid #ccc;border-radius:12px;background:#fff;font:inherit}
 button{min-height:46px;padding:10px 14px;border:1px solid #ccc;border-radius:12px;background:#fff;font:inherit;font-weight:600}
 button:active{transform:scale(.99)}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
@@ -14,10 +14,7 @@ button:active{transform:scale(.99)}
 .note,.status{font-size:13px;color:#666;line-height:1.4}
 .contact-row{padding:12px 0;border-top:1px solid #eee}
 .contact-row:first-child{border-top:0}
-.contact-row{display:flex;gap:8px}
-.contact-row .pick{flex:1;text-align:left}
-.contact-row .send{flex:none;width:52px}
+.contact-row button{width:100%;text-align:left}
 .empty{color:#777;padding:8px 0}
 .status{margin:14px 2px}
 @media(max-width:420px){main{padding:18px 12px}.grid{grid-template-columns:1fr}}
-textarea{resize:vertical}

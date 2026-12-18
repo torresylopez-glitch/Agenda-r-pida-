@@ -23,11 +23,6 @@
 <p class="note">Versión inicial: usa contactos de prueba. Más adelante probaremos el acceso real a Contactos del iPhone.</p>
 </section>
 
-<section id="results" class="card" hidden>
-<h2>Contactos de prueba</h2>
-<div id="list"></div>
-</section>
-
 <section class="card">
 <h2>Contacto seleccionado</h2>
 <div id="contact">Ninguno seleccionado</div>
@@ -35,8 +30,6 @@
 <button id="call">📞 Llamar</button>
 <button id="wa">💬 WhatsApp</button>
 </div>
-<label for="message">Mensaje de WhatsApp</label>
-<textarea id="message" rows="3" placeholder="Escribe el mensaje (opcional)"></textarea>
 </section>
 
 <section class="card">
@@ -60,6 +53,11 @@
 <h2>Próxima cita</h2>
 <div id="next">No hay ninguna cita creada desde esta PWA.</div>
 <button id="add" class="primary">➕ Añadir cita</button>
+</section>
+
+<section id="results" class="card" hidden>
+<h2>Contactos de prueba</h2>
+<div id="list"></div>
 </section>
 
 <p id="status" class="status" aria-live="polite"></p>
